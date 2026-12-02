@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#06142f">
+  <meta name="description" content="Демонстрационный прототип сайта мастерской тентов для катеров, лодок и яхт.">
+  <title>ФАРВАТЕР — тенты для катеров</title>
+  <link rel="preload" href="golos-text.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="stylesheet" href="style.css">
+  <style>@font-face{font-family:Golos;src:url('golos-text.ttf')}.hero-image{background-image:linear-gradient(90deg,rgba(3,13,43,.35),rgba(3,13,43,.08)),url('hero-marine-cover.png')}.hero-word{font-size:clamp(5.4rem,14vw,15rem);top:22%}.hero-copy{bottom:14%;max-width:560px}.hero h1{font-size:clamp(2.8rem,4.4vw,5.4rem)}@media(max-width:760px){.hero-word{font-size:17vw;top:25%}}</style>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#services">К услугам</a>
+  <header class="top" id="top"><a class="brand" href="#top"><i></i>ФАРВАТЕР <span>ТЕНТЫ ДЛЯ КАТЕРОВ</span></a><nav><a href="#services">Изделия</a><a href="#process">Процесс</a><a href="#works">Работы</a><a href="#contacts">Контакты</a></nav><a class="cta" href="#request">Рассчитать тент</a></header>
+  <main>
+    <section class="hero"><div class="hero-image"></div><div class="hero-grid"></div><div class="hero-topline"><span>Пошив тентов для лодок, катеров и яхт</span><span>Демонстрационный прототип</span></div><div class="hero-word">ФАРВАТЕР</div><div class="hero-copy"><h1>Тент, который<br><em>повторяет линию корпуса.</em></h1><a class="light-button" href="#services">Выбрать изделие</a></div><div class="hero-foot"><a href="#services">↓&nbsp; Изделия и расчёт</a><span>Замер · лекала · пошив · монтаж</span></div></section>
+
+    <section class="section services" id="services"><div class="wrap"><div class="head"><div><p class="eyebrow">Изделия</p><h2>Что защитим<br><em>на воде?</em></h2></div><p>Выберите тип тента — карточка покажет задачу, состав комплекта и ориентир для первого разговора.</p></div><div class="tabs" role="tablist"><button class="active" data-service=" ходовой">Ходовой</button><button data-service="транспортировочный">Транспортировочный</button><button data-service="стояночный">Стояночный</button><button data-service="кормовой">Кормовой</button></div><div class="service-panel"><div class="service-list"><button class="selected" data-item="0">Защита от ветра и брызг</button><button data-item="1">Обзор из кокпита</button><button data-item="2">Быстрый доступ к салону</button><div class="service-arrows"><button id="prev" aria-label="Предыдущий пункт">↑</button><span id="counter">1 / 3</span><button id="next" aria-label="Следующий пункт">↓</button></div></div><article id="service-card"></article></div></div></section>
+
+    <section class="section dark" id="process"><div class="wrap split"><div><p class="eyebrow">Как работаем</p><h2>Сначала<br><em>снимем мерки.</em></h2><a href="#request" class="text-link">Оставить запрос на расчёт</a></div><div class="steps"><div><b>01</b><h3>Обсуждаем задачу</h3><p>Уточняем тип судна, сценарий использования и желаемую комплектацию.</p></div><div><b>02</b><h3>Снимаем лекала</h3><p>Конструкция строится под конкретный корпус и фурнитуру.</p></div><div><b>03</b><h3>Шьём и примеряем</h3><p>Проверяем посадку, натяжение и работу молний перед передачей.</p></div></div></div></section>
+
+    <section class="section proof" id="works"><div class="wrap"><div class="head"><div><p class="eyebrow">Портфолио</p><h2>Готовые <em>проекты.</em></h2></div><p>В демоверсии оставлены нейтральные места под реальные фото пошива и установок клиента.</p></div><div class="work-grid"><figure><div class="photo-placeholder"><span>Фото тента<br>на катере</span></div><figcaption>Ходовой тент <small>Фото проекта</small></figcaption></figure><figure><div class="photo-placeholder"><span>Фото тента<br>на лодке</span></div><figcaption>Стояночный тент <small>Фото проекта</small></figcaption></figure><figure><div class="photo-placeholder"><span>Фото деталей<br>и фурнитуры</span></div><figcaption>Фурнитура и окна <small>Фото проекта</small></figcaption></figure></div></div></section>
+
+    <section class="section location" id="contacts"><div class="wrap split"><div><p class="eyebrow">География</p><h2>Работаем<br><em>по маршруту.</em></h2><p class="place">Ваш город<br>и выезд к причалу</p><p>Реальный адрес и зона выезда указываются владельцем после запуска.</p><p class="muted">Демо-сайт: контакты вымышлены.</p></div><div class="map"><span class="pin">●</span><b>Ваш причал</b><i></i><i></i><i></i><small>Схема выезда</small></div></div></section>
+
+    <section class="section request" id="request"><div class="wrap split"><div><p class="eyebrow">Запрос на расчёт</p><h2>Начнём<br><em>с лодки.</em></h2><p>Оставьте тип судна и контакты. В этом прототипе форма не отправляет данные владельцу.</p><p class="muted">Используйте вымышленные данные для проверки.</p></div><form id="demo-form"><h3>Рассчитать тент</h3><div class="form-grid"><label>Ваше имя<input required maxlength="80" placeholder="Как к вам обращаться?"></label><label>Телефон<input required inputmode="tel" placeholder="+7 900 000-00-00"></label><label>Тип судна<select><option>Катер</option><option>Лодка</option><option>Яхта</option><option>Не знаю</option></select></label><label>Тип тента<select><option>Нужна консультация</option><option>Ходовой</option><option>Транспортировочный</option><option>Стояночный</option></select></label><label class="wide">Комментарий<textarea placeholder="Марка судна, длина, что нужно защитить"></textarea></label></div><label class="check"><input type="checkbox" required> Согласен на сохранение тестовой заявки в этом браузере.</label><button class="submit">Оставить запрос</button><p id="status" aria-live="polite"></p></form></div></section>
+
+    <section class="section faq"><div class="wrap split"><div><p class="eyebrow">Вопросы</p><h2>До первого<br><em>замера.</em></h2></div><div class="faq-list"><details><summary>Можно рассчитать стоимость по фото?</summary><p>Для предварительного разговора — да. Точную конструкцию подтверждают после замера.</p></details><details><summary>Вы работаете с судами в другом городе?</summary><p>Этот блок редактируется владельцем: здесь указываются реальные условия выезда или доставки.</p></details><details><summary>Сколько времени занимает пошив?</summary><p>Срок зависит от сложности конструкции, сезона и очереди. На демо-сайте сроки не заявляются как реальные.</p></details></div></div></section>
+  </main>
+  <footer><a class="brand" href="#top"><i></i>ФАРВАТЕР <span>ТЕНТЫ ДЛЯ КАТЕРОВ</span></a><p>Демонстрационный прототип для мастерских по пошиву тентов.</p></footer>
+</body>
+</html>
+
